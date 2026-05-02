@@ -1,5 +1,5 @@
 node_modules/
-mochawesome-reports/
+mochawesome-report/
 logs
 *.log
 npm-debug.log*
